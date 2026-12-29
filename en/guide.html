@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide: Guardian Timer</title>
+<meta name="description" content="Guide to Guardian Timer: setup, starting the timer, inviting watchers, alarm, widget, limits and troubleshooting.">
+<link rel="icon" href="../img/icon-64.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="alternate" hreflang="de" href="../doku.html">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../img/icon-64.png" alt="" width="34" height="34"><span>Guardian Timer</span></a>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a class="lang" href="../doku.html" lang="de" hreflang="de">Deutsch</a></nav>
+</div></header>
+<main id="main">
+<div class="page-head"><div class="wrap"><h1>Guide</h1><p class="lead">From setup to troubleshooting. No previous knowledge needed.</p></div></div>
+<div class="wrap doc"><details class="toc" open><summary>Contents</summary><ol><li><a href="#terms">Sender and watcher</a></li><li><a href="#requirements">What you need</a></li><li><a href="#setup">Set up the app</a></li><li><a href="#timer">Use the timer</a></li><li><a href="#icloud">Has the check-in arrived?</a></li><li><a href="#invite">Invite watchers</a></li><li><a href="#join">Watch over someone</a></li><li><a href="#overdue">When a check-in is missing</a></li><li><a href="#focus">Time Sensitive Notifications and Focus</a></li><li><a href="#widget">Widget and Live Activity</a></li><li><a href="#stop-watching">Stop watching</a></li><li><a href="#limits">Limits of the app</a></li><li><a href="#help">Troubleshooting</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details>
+<article class="text">
+<section id="terms"><h2>Sender and watcher</h2>
+<p>Two terms appear throughout this guide:</p>
+<ul><li>The <strong>sender</strong> starts the timer and confirms regularly that everything is OK.</li>
+<li>A <strong>watcher</strong> has been invited and is alerted when a check-in is missing.</li></ul>
+<p>Both use the same app. You can be both at once: run your own timer and watch over others.</p>
+</section>
+<section id="requirements"><h2>What you need</h2>
+<ul>
+<li>an iPhone with iOS 17 or later for everyone involved</li>
+<li>the app and a signed-in iCloud account on each iPhone, everyone with their own</li>
+<li>an internet connection on both sides</li>
+<li>permission for location and notifications</li></ul>
+<p>Without an iCloud account the timer only runs on your iPhone. You cannot invite anyone.</p>
+</section>
+<section id="setup"><h2>Set up the app</h2>
+<ol class="steps"><li>Open Guardian Timer. The first time, you see two permissions.</li><li>Next to <strong>Location access</strong>, tap “Allow” and choose “Allow While Using App”.</li><li>Next to <strong>Alert notifications</strong>, tap “Allow” and confirm the iOS prompt.</li><li>When both check marks are green, tap <strong>“Welcome to Guardian Timer”</strong> at the bottom.</li></ol><div class="shots">
+<figure><div class="phone"><img src="../img/en/intro.webp" alt="Introduction with the permissions Location access and Alert notifications" width="660" height="1434" loading="lazy"></div><figcaption>Introduction with two permissions</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/ready.webp" alt="Start screen with a wheel to set the interval and a large green “Start” button" width="660" height="1434" loading="lazy"></div><figcaption>Ready to start</figcaption></figure>
+</div><div class="note"><p>You can only finish the introduction once both permissions are granted. If you declined one, the app takes you to the iOS Settings, where you can turn it on.</p></div>
+</section>
+<section id="timer"><h2>Use the timer</h2>
+<h3>Choose the interval and start</h3>
+<p>Under “My timer”, set how often you want to check in: 5 minutes to 6 hours, in steps of 5 minutes. Then tap <strong>“Start”</strong>. Starting counts as your first check-in and includes your location.</p><div class="note"><p>Choose an interval that is too long rather than too short. At 5 minutes, a brief loss of signal is enough for a false alarm. At 1 hour, there is time to check in again.</p></div>
+<h3>Check in</h3><p>Tap <strong>“I’m OK”</strong> before the time runs out. The timer starts over, and your watchers see the new time and location. A notification reminds you two minutes before the end.</p>
+<h3>Stop</h3><p>Drag the red slider <strong>“Slide to stop timer”</strong> all the way to the right. This ends the session for everyone: your check-ins and locations are deleted and disappear from your watchers’ iPhones once iCloud has delivered the stop.</p>
+<p>To change the interval, stop the timer and start it again. Your watchers will then need a new link.</p><div class="shots">
+<figure><div class="phone"><img src="../img/en/timer.webp" alt="Running timer with 29 minutes left, “I’m OK”, “Share Link”, “3 watchers” and the stop slider" width="660" height="1434" loading="lazy"></div><figcaption>The timer is running</figcaption></figure>
+</div><div class="note"><p>After starting, you can leave the app and lock your iPhone. The timer keeps running.</p></div>
+</section>
+<section id="icloud"><h2>Has the check-in arrived?</h2>
+<p>Below the remaining time you can see whether your last check-in is in iCloud:</p><div class="scroll"><table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td>Sending to iCloud …</td><td>The transfer is in progress.</td></tr><tr><td><span class="ok">Arrived in iCloud</span></td><td>iCloud has the check-in. The app does not show whether it is already on your watchers’ iPhones.</td></tr><tr><td><span class="late">Not in iCloud yet</span></td><td>After 30 seconds there is still no confirmation, usually because of poor reception. Your watchers may get an alarm although you checked in.</td></tr></tbody></table></div><div class="shots">
+<figure><div class="phone"><img src="../img/en/delayed.webp" alt="Timer with the orange message “Not in iCloud yet”" width="660" height="1434" loading="lazy"></div><figcaption>Message when there is no connection</figcaption></figure>
+</div><p>After you stop a shared session, the line also stays until the stop has been delivered.</p>
+</section>
+<section id="invite"><h2>Invite watchers</h2>
+<ol class="steps"><li>Start the timer. Only then is there something to share.</li><li>Tap <strong>“Share Link”</strong>. The app creates an iCloud link, which can take a few seconds.</li><li>Tap the window and send the link, for example in a message or by email.</li><li>The number of your watchers now appears next to “Share Link”. It turns green as soon as someone has joined.</li></ol><div class="shots">
+<figure><div class="phone"><img src="../img/en/share.webp" alt="“Invite Watcher” window with the “Share Link” button" width="660" height="1434" loading="lazy"></div><figcaption>Send the link</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/watchers.webp" alt="List of three watchers, one of them without a name as “Watcher 2”" width="660" height="1434" loading="lazy"></div><figcaption>List of your watchers</figcaption></figure>
+</div><h3>Several watchers</h3><p>Send the same link to more people, even while the timer is running. Tap the number to open the list. Names only appear if iCloud provides them. Otherwise you see “Watcher 2”, for example.</p><div class="note warn"><p><strong>Anyone with the link can join</strong> and see your check-ins and locations. Only send it to people you trust and never post it publicly. You cannot remove individual watchers in the app. To do that, stop the timer and start it again.</p></div><div class="note"><p>The link belongs to the current session. Each time you stop and start again, your watchers need a new one.</p></div>
+</section>
+<section id="join"><h2>Watch over someone</h2>
+<ol class="steps"><li>Install Guardian Timer, set it up and allow notifications. Without them there is no alarm.</li><li>Tap the invitation link and accept the invitation. The app switches to “Watcher”.</li><li>If the app does not open, copy the link, tap <strong>+</strong> at the top right of “Watcher”, paste it and tap “Join Session”.</li></ol><h3>The list</h3><p>Expired sessions with <strong>TIMEOUT</strong> are at the top, active ones with <strong>OK</strong> below. You see when the last check-in came and how many there have been. Pull the list down to reload it.</p>
+<h3>The map</h3><p>Tap an entry. The numbers show the locations in order, the highest is the latest. The map only shows where the sender was <em>when checking in</em>. It does not follow them.</p><div class="shots">
+<figure><div class="phone"><img src="../img/en/list.webp" alt="Watcher list with one expired entry, last check-in 17 minutes ago" width="660" height="1434" loading="lazy"></div><figcaption>List of sessions</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/map.webp" alt="Map of Berlin with four numbered locations" width="660" height="1434" loading="lazy"></div><figcaption>Map with locations</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/join.webp" alt="“Add link” window with a text field" width="660" height="1434" loading="lazy"></div><figcaption>Paste a link</figcaption></figure>
+</div><div class="note warn"><p><strong>Do not swipe the app away.</strong> It then receives no check-ins until you open it again, and the scheduled alarm goes off although everything is fine. Simply going to the Home Screen is no problem.</p></div>
+</section>
+<section id="overdue"><h2>When a check-in is missing</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Time</th><th scope="col">Sender</th><th scope="col">Watcher</th></tr></thead><tbody><tr><td>2 minutes before the end</td><td>“Reminder” notification</td><td>&ndash;</td></tr><tr><td>Time is up</td><td>“Timer expired” notification, the display turns red</td><td>The entry changes to TIMEOUT</td></tr><tr><td>1 minute later</td><td>While the app is active, the notification repeats every minute</td><td>“ALARM” notification</td></tr><tr><td>3, 5 and 7 minutes later</td><td>&ndash;</td><td>The alarm repeats three times</td></tr></tbody></table></div><div class="shots">
+<figure><div class="phone"><img src="../img/en/overdue.webp" alt="“Timer expired” in red with the “I’m OK” button" width="660" height="1434" loading="lazy"></div><figcaption>Sender: time is up</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/alarm.webp" alt="“ALARM: iPhone” notification above the watcher list" width="660" height="1434" loading="lazy"></div><figcaption>Watcher: alarm</figcaption></figure>
+</div><h3>If you are the sender</h3><p>If you are fine, tap “I’m OK”. The timer continues, and your watchers’ remaining alarms are cancelled once your check-in reaches them.</p>
+<h3>If you are a watcher</h3><ol class="steps"><li>Open the app and see whether a check-in has arrived in the meantime.</li><li>Call the sender.</li><li>If you cannot reach them, look at the last location on the map. It can be as old as the last check-in.</li><li>If you suspect an emergency, call 112 or your local emergency number and give the place and time of the last check-in.</li></ol><div class="note"><p>The alarm is scheduled in advance on the watcher’s iPhone. It therefore also goes off if the sender’s iPhone has failed or the watcher has no connection at that moment. At least one check-in must have reached the watcher before.</p></div>
+</section>
+<section id="focus"><h2>Time Sensitive Notifications and Focus</h2>
+<p>The watcher’s alarm is a Time Sensitive Notification. It appears even when a Focus such as Do Not Disturb is on, provided iOS allows it for the app.</p>
+<p>Check under <strong>Settings › Notifications › GuardianTimer</strong>: “Allow Notifications” and “Time Sensitive Notifications” should be on.</p><div class="note warn"><p>Silent mode and a low volume also apply to the alarm. If you are watching at night, turn the sound on.</p></div><p>The sender’s reminder and expiry message are normal notifications. A Focus can hold them back.</p>
+</section>
+<section id="widget"><h2>Widget and Live Activity</h2>
+<p>While the timer is running, the remaining time appears on the Lock Screen and, on iPhones with Dynamic Island, at the top of the screen. When time is up, it changes to “Overdue”.</p><figure class="strip"><img src="../img/en/lock-crop.webp" alt="Live Activity on the Lock Screen: “Next check-in in” with the remaining time" width="1120" height="288" loading="lazy"><figcaption>Live Activity on the Lock Screen</figcaption></figure><figure class="strip"><img src="../img/en/island-crop.webp" alt="Expanded Dynamic Island with the time until the next check-in" width="1120" height="268" loading="lazy"><figcaption>Dynamic Island after a long press</figcaption></figure><h3>Add a widget</h3><ol class="steps"><li>Touch and hold an empty area of the Home Screen.</li><li>Tap “Edit”, then “Add Widget”.</li><li>Search for “Guardian”, choose a size and add the widget.</li></ol><figure class="strip"><img src="../img/en/widgets-crop.webp" alt="Small and medium widget with the remaining time" width="1120" height="1167" loading="lazy"><figcaption>Widget in two sizes</figcaption></figure><p>There is also a round and a rectangular widget for the Lock Screen. You can only check in inside the app: otherwise an accidental tap on a widget would count as a sign of life.</p>
+</section>
+<section id="stop-watching"><h2>Stop watching</h2>
+<p>As a watcher, go to “Settings”, tap <strong>“Stop Watching All”</strong> and confirm. You will get no more alarms, including on your other devices with the same iCloud account. The sender no longer sees you in the list.</p>
+<p>You cannot leave a single session. To watch someone again, you need another invitation link. Your own timer keeps running.</p><div class="shots">
+<figure><div class="phone"><img src="../img/en/settings.webp" alt="Settings with “Open iOS Settings” and “Stop Watching All”" width="660" height="1434" loading="lazy"></div><figcaption>Settings</figcaption></figure>
+<figure><div class="phone"><img src="../img/en/leave.webp" alt="Confirmation “Stop Watching All?”" width="660" height="1434" loading="lazy"></div><figcaption>Confirmation</figcaption></figure>
+</div><p>If there is no connection, the app finishes leaving in iCloud later.</p>
+</section>
+<section id="limits"><h2>Limits of the app</h2>
+<div class="note alarm"><p><strong>Guardian Timer is not an emergency service and does not replace one.</strong> The app only informs the people you have invited. In an emergency, call 112 or your local emergency number.</p></div><ul>
+<li><strong>No guarantee.</strong> Notifications depend on iOS and iCloud. They can be late or fail.</li>
+<li><strong>False alarms.</strong> If a check-in reaches the watcher too late, the alarm goes off. This is more likely with short intervals, poor reception and in Low Power Mode.</li>
+<li><strong>Swiping up.</strong> Once the watcher has swiped the app away, it receives nothing in the background.</li>
+<li><strong>First check-in.</strong> If nothing has reached the watcher since joining, their iPhone cannot schedule an alarm.</li>
+<li><strong>Location.</strong> It comes from the last check-in and can be missing, for example indoors. It is not tracked afterwards.</li>
+<li><strong>Battery and network.</strong> If the watcher’s iPhone is off, no alarm appears there. Several watchers reduce this risk.</li></ul>
+<p>Try the app together before you rely on it: check in once and let the timer run out once on purpose.</p>
+</section>
+<section id="help"><h2>Troubleshooting</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Problem</th><th scope="col">What helps</th></tr></thead><tbody><tr><td>“The link could not be created”</td><td>Sign in to iCloud in the iOS Settings or check your internet connection. Then tap “Try again”. The timer keeps running in the meantime.</td></tr><tr><td>The link does not open in the app</td><td>Copy it and paste it under “Watcher” using <strong>+</strong>.</td></tr><tr><td>“The invitation could not be accepted”</td><td>Check your connection and iCloud account. If the sender has started again, ask for the new link.</td></tr><tr><td>The list is empty after joining</td><td>Wait a few seconds and pull the list down.</td></tr><tr><td>No alarm appears</td><td>If the list says “Notifications are turned off”, tap “Open iOS Settings” and allow them. Also check the sound and Time Sensitive Notifications.</td></tr><tr><td>Frequent false alarms</td><td>Choose a longer interval. On the watcher’s iPhone, do not swipe the app away and leave Background App Refresh on.</td></tr><tr><td>“No coordinates received”</td><td>The sender has not allowed location access, or the iPhone could not find its position. The alarm still works.</td></tr><tr><td>“Not saved”</td><td>The check-in was not recorded and the timer continues unchanged. Close the message and try again.</td></tr></tbody></table></div>
+</section>
+<section id="faq"><h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>Why does the watcher only see “iPhone” instead of a name?</summary><p>Since iOS 16, iOS only gives apps the general device name unless they have special permission. If you watch several people, tell them apart by time and location.</p></details><details><summary>Does the sender have to keep the app open?</summary><p>No. You can leave it and lock the iPhone. You do have to check in inside the app.</p></details><details><summary>Can my watchers always see where I am?</summary><p>No. Your location is only recorded at the start and each time you tap “I’m OK”.</p></details><details><summary>What happens if my battery runs out?</summary><p>Your check-in will be missing, and your watchers get an alarm after the time is up.</p></details><details><summary>How many watchers can I have?</summary><p>The app sets no limit of its own. Apple limits an iCloud share to 100 participants.</p></details><details><summary>Does the app work with Android?</summary><p>No. Sender and watchers all need an iPhone.</p></details><details><summary>I deleted the app while the timer was running. What now?</summary><p>Your watchers will get an alarm, and the entries stay in your iCloud storage. Let your watchers know. You can delete the data under iCloud storage in the iOS Settings.</p></details></div><p>Your question is not here? <a href="contact.html">Get in touch</a></p>
+</section>
+</article></div>
+</main>
+<footer><div class="wrap">
+  <p>Guardian Timer</p>
+  <a href="guide.html">Guide</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="contact.html">Contact and legal notice</a>
+</div></footer>
+</body>
+</html>

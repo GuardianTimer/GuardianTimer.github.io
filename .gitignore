@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+# Nur lokal: Store-Texte, offene Punkte, Vorschaubilder
+/intern/
