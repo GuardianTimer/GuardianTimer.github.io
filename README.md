@@ -12,7 +12,9 @@ Statische Website, Deutsch und Englisch. Kein Generator, keine Skripte, keine ex
 
 - Gestaltung: `css/site.css`, hell und dunkel nach Systemeinstellung
 - Bilder: `img/de`, `img/en` (WebP)
-- Alle Verweise sind relativ. Die Seite funktioniert damit unter jeder Adresse und in jedem Unterordner.
+- Adresse: https://guardiantimer.github.io, Repository `GuardianTimer/GuardianTimer.github.io`
+- Verweise und Bilder sind relativ. Nur `canonical` und `hreflang` im Kopf jeder Seite nennen die volle Adresse. Sie muss beim Umzug angepasst werden.
+- Die App verlinkt unter „Einstellungen“ auf `doku.html`, `datenschutz.html`, `en/guide.html` und `en/privacy.html`. Diese Dateinamen nicht ändern.
 
 ## Lokal ansehen
 
@@ -26,7 +28,7 @@ Danach http://localhost:8765 aufrufen.
 
 ## Vor dem Veröffentlichen
 
-Alle gelb markierten Platzhalter ersetzen. Diese Suche darf nichts mehr finden:
+Alle gelb markierten Platzhalter ersetzen. Offen ist nur noch das Datum der Datenschutzerklärung. Diese Suche darf nichts mehr finden:
 
 ```bash
 grep -rnE "PLATZHALTER|PLACEHOLDER" --include="*.html" .

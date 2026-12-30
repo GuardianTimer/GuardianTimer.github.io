@@ -13,10 +13,11 @@ final class SiteShots: XCTestCase {
     }
     func launch(minutes: Int, _ more: [String] = []) {
         app.terminate()
-        app.launchArguments = ["-hasSeenOnboarding", "YES", "-TimerManager.timeoutMinutes", "\(minutes)"] + more
+        app.launchArguments = ["-hasSeenOnboarding", "YES", "-TimerManager.timeoutMinutes", "\(minutes)", "-senderName", "Tim"] + more
         app.launch()
         sleep(1)
     }
+    /// Mitteilungen fragt die App in der Einführung oder beim Start ab. Hier genügt test1, die Freigabe gilt danach weiter.
     func allowAlerts() {
         for _ in 0..<2 {
             let alert = sb.alerts.firstMatch
@@ -28,8 +29,6 @@ final class SiteShots: XCTestCase {
     func tap(_ key: String) { app.buttons[texts[key]!].firstMatch.tap() }
     func tab(_ index: Int) { app.tabBars.buttons.element(boundBy: index).tap(); sleep(1) }
     func point(_ x: Double, _ y: Double) -> XCUICoordinate { app.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)) }
-    /// Fenster ohne X schließen
-    func dragSheetDown() { point(0.5, 0.52).press(forDuration: 0.1, thenDragTo: point(0.5, 0.97)); sleep(2) }
     func stopTimer() {
         let y = app.staticTexts[texts["slide_to_stop_text"]!].frame.midY, origin = app.coordinate(withNormalizedOffset: .zero)
         origin.withOffset(CGVector(dx: 41, dy: y)).press(forDuration: 0.2, thenDragTo: origin.withOffset(CGVector(dx: app.frame.width - 5, dy: y)))
@@ -39,20 +38,22 @@ final class SiteShots: XCTestCase {
     func lockButton() { XCUIDevice.shared.perform(NSSelectorFromString("pressLockButton")); sleep(2) }
 
     func test1Screens() {
-        app.launch(); sleep(3); shot("intro")
-        launch(minutes: 30); allowAlerts(); shot("ready")
+        app.launch(); sleep(3); shot("intro"); tap("button_allow"); allowAlerts()
+        launch(minutes: 30); shot("ready")
         launch(minutes: 30, ["-demo"]); tab(1); sleep(1); shot("alarm")
         sleep(7); shot("list")
-        app.staticTexts["iPhone"].firstMatch.tap(); sleep(6); shot("map"); dragSheetDown()
-        point(0.92, 0.105).tap(); sleep(2); shot("join"); dragSheetDown()
+        app.staticTexts["Lena"].firstMatch.tap(); sleep(6); shot("map"); tap("button_close"); sleep(1)
+        point(0.92, 0.105).tap(); sleep(2); shot("join"); tap("button_close"); sleep(1)
         tab(2); shot("settings"); tap("settings_button_unsubscribe_all"); sleep(2); shot("leave")
+        // Beobachtung wirklich beenden, sonst liegen die Wiederholungen des Alarms über späteren Bildern
+        app.buttons.matching(NSPredicate(format: "label == %@", texts["settings_button_unsubscribe_all"]!)).allElementsBoundByIndex.last?.tap(); sleep(2)
         launch(minutes: 30); tab(0); tap("button_start"); sleep(3)
         tap("button_share_link"); sleep(2); shot("share"); tap("button_close"); sleep(2); shot("timer")
         app.buttons["watcherCount"].tap(); sleep(2); shot("watchers"); tap("button_close"); sleep(1); stopTimer()
     }
 
     func test2LiveActivityAndWidgets() {
-        launch(minutes: 30); allowAlerts(); tap("button_start"); sleep(3)
+        launch(minutes: 30); tap("button_start"); sleep(3)
         XCUIDevice.shared.press(.home); sleep(2)
         sb.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.035)).press(forDuration: 1.2); sleep(1); shot("island")
         XCUIDevice.shared.press(.home); sleep(1)
@@ -77,7 +78,7 @@ final class SiteShots: XCTestCase {
     }
 
     func test3Overdue() {
-        launch(minutes: 30, ["-slow"]); allowAlerts(); tap("button_start"); sleep(33); shot("delayed"); stopTimer()
+        launch(minutes: 30, ["-slow"]); tap("button_start"); sleep(33); shot("delayed"); stopTimer()
         launch(minutes: 1); tap("button_start"); sleep(68); shot("overdue"); stopTimer()
     }
 }

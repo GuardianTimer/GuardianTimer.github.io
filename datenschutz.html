@@ -7,7 +7,9 @@
 <meta name="description" content="Welche Daten Guardian Timer verarbeitet, wo sie liegen, wer sie sieht und wie du sie löschst.">
 <link rel="icon" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<link rel="alternate" hreflang="en" href="en/privacy.html">
+<link rel="canonical" href="https://guardiantimer.github.io/datenschutz.html">
+<link rel="alternate" hreflang="de" href="https://guardiantimer.github.io/datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://guardiantimer.github.io/en/privacy.html">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -22,7 +24,7 @@
 <p>Stand: <span class="ph">[PLATZHALTER: Datum]</span></p>
 <h2 id="kurz">Das Wichtigste</h2>
 <ul><li>Der Entwickler betreibt keinen Server für die App und kann deine Einträge in iCloud nicht lesen.</li>
-<li>Deine Bestätigungen und Standorte sehen du und alle, die über deinen Einladungslink beigetreten sind.</li>
+<li>Deinen Anzeigenamen, deine Bestätigungen und deine Standorte sehen du und alle, die über deinen Einladungslink beigetreten sind.</li>
 <li>Der Standort wird nur beim Start des Timers und beim Bestätigen bestimmt. Eine fortlaufende Ortung gibt es nicht.</li>
 <li>Beim Stoppen löscht die App die Einträge der Sitzung.</li>
 <li>Es gibt keine Werbung, keine Analysedienste und kein Tracking.</li></ul>
@@ -31,7 +33,8 @@
 <h2 id="daten">Welche Daten die App verarbeitet</h2>
 <h3>Wenn du einen Timer startest (Sender)</h3>
 <p>Beim Start und bei jeder Bestätigung legt die App einen Eintrag an. Er enthält:</p>
-<ul><li>Datum und Uhrzeit</li><li>deinen Standort als Koordinaten, falls verfügbar</li><li>die Gerätebezeichnung, die iOS der App mitteilt, in der Regel „iPhone“</li><li>eine zufällige Kennung dieser App-Installation, damit Einträge derselben Person zusammenbleiben</li></ul>
+<ul><li>Datum und Uhrzeit</li><li>deinen Standort als Koordinaten, falls verfügbar</li><li>deinen Anzeigenamen, falls du unter „Einstellungen“ einen eingetragen hast, sonst die Gerätebezeichnung, die iOS der App mitteilt, in der Regel „iPhone“</li><li>eine zufällige Kennung dieser App-Installation, damit Einträge derselben Person zusammenbleiben</li></ul>
+<p>Der Anzeigename ist freiwillig und kann ein Spitzname sein. Deine Watcher sehen ihn in der Liste, auf der Karte und im Alarm, auch auf ihrem Sperrbildschirm. Änderst oder löschst du ihn, gilt das ab der nächsten Bestätigung. Frühere Einträge behalten den alten Namen, bis du den Timer stoppst. In deinem Widget und deiner Live-Aktivität erscheint er nicht.</p>
 <p>Zur Sitzung gehören außerdem Startzeit, Intervall und eine zufällige Kennung.</p>
 <h3>Wenn du jemanden beobachtest (Watcher)</h3>
 <p>Die App speichert eine Kopie der Einträge des Senders auf deinem iPhone und plant daraus die Alarme. Der Sender sieht, dass du beigetreten bist, und deinen Namen, sofern iCloud ihn bereitstellt. E-Mail-Adresse und Telefonnummer zeigt die App nicht an.</p>
@@ -39,21 +42,21 @@
 <p>Einstellungen, Ablaufzeit des Timers, geplante Alarme, die beobachteten Sitzungen und der letzte Stand der Watcher-Liste liegen lokal. Für Widget und Live-Aktivität gibt die App Start- und Ablaufzeit an ihre eigene Erweiterung auf demselben iPhone weiter.</p>
 <h2 id="zweck">Wozu die Daten dienen</h2>
 <p>Ausschließlich dazu, deinen Watchern deine Bestätigungen zu zeigen und sie zu alarmieren, wenn eine ausbleibt.</p>
-<p>Rechtsgrundlage: <span class="ph">[PLATZHALTER: nach Prüfung ergänzen]</span></p>
+<p>Rechtsgrundlage: Soweit der Entwickler für die Verarbeitung verantwortlich ist, gilt: Zeitpunkte und Freigabe sind nötig, um die von dir gewünschte Funktion bereitzustellen (Art. 6 Abs. 1 Buchst. b DSGVO). Den Standort verwendet die App nur, wenn du ihn in iOS erlaubt hast (Einwilligung, Art. 6 Abs. 1 Buchst. a DSGVO). E-Mails werden verarbeitet, um sie zu beantworten, und die Website wird bei GitHub bereitgestellt, um über die App zu informieren (berechtigtes Interesse, Art. 6 Abs. 1 Buchst. f DSGVO).</p>
 <h2 id="icloud">Speicherung in iCloud</h2>
 <p>Bist du bei iCloud angemeldet, speichert die App die Einträge über Apples Dienst CloudKit in deinem privaten iCloud-Bereich. Sie werden auch auf deine anderen Geräte mit demselben Apple Account übertragen, auf denen die App installiert ist. Apple betreibt iCloud und verarbeitet die Daten nach der <a href="https://www.apple.com/legal/privacy/de-ww/">Datenschutzrichtlinie von Apple</a>. Die App ergänzt keine eigene Verschlüsselung. Ohne iCloud bleiben die Einträge auf deinem iPhone.</p>
 <h2 id="freigabe">Freigabe an Watcher</h2>
-<p>Erst wenn du auf „Link teilen“ tippst, wird die Sitzung in iCloud freigegeben. <strong>Jeder, der den Link hat, kann beitreten und die Einträge dieser Sitzung lesen</strong>, auch wenn ihm der Link weitergeleitet wurde. Das schließt frühere Standorte seit dem Start ein. Ändern können Watcher nichts. Wie viele beigetreten sind, siehst du in der App. Einzelne Personen kannst du dort nicht ausschließen. Stoppe dafür den Timer.</p>
+<p>Erst wenn du auf „Link teilen“ tippst, wird die Sitzung in iCloud freigegeben. <strong>Jeder, der den Link hat, kann beitreten und die Einträge dieser Sitzung lesen</strong>, auch wenn ihm der Link weitergeleitet wurde. Das schließt deinen Anzeigenamen und frühere Standorte seit dem Start ein. Ändern können Watcher nichts. Wie viele beigetreten sind, siehst du in der App. Einzelne Personen kannst du dort nicht ausschließen. Stoppe dafür den Timer.</p>
 <p>Apples Einladungsfenster kann dem Eingeladenen Angaben aus deinem Apple Account zeigen, etwa deinen Namen.</p>
 <h2 id="berechtigungen">Berechtigungen</h2>
 <ul><li><strong>Standort beim Verwenden der App:</strong> für den Standort beim Start und beim Bestätigen. Trifft er verspätet ein, trägt die App ihn in denselben Eintrag nach.</li>
 <li><strong>Mitteilungen:</strong> für Erinnerung, Ablaufmeldung und Alarm. Die App erzeugt sie auf dem Gerät. Stille Mitteilungen von Apple melden ihr außerdem, dass sich Daten in iCloud geändert haben.</li></ul>
-<p>Du kannst beides in den iOS-Einstellungen zurücknehmen. Ohne Standort enthalten neue Einträge keine Koordinaten. Ohne Mitteilungen kommt kein Alarm.</p>
+<p>Beide sind freiwillig, der Timer läuft auch ohne sie. Du kannst sie in den iOS-Einstellungen zurücknehmen. Ohne Standort enthalten neue Einträge keine Koordinaten. Ohne Mitteilungen kommt kein Alarm.</p>
 <h2 id="karte">Karte</h2>
 <p>Die Karte kommt von Apple Karten. Beim Öffnen lädt iOS den angezeigten Ausschnitt von Apple. Dabei verarbeitet Apple technische Daten wie die IP-Adresse und den angefragten Bereich.</p>
 <h2 id="loeschen">Speicherdauer und Löschen</h2>
 <ul><li><strong>Während der Timer läuft,</strong> bleiben alle Einträge der Sitzung gespeichert, auch wenn er abgelaufen ist. Eine automatische Löschung nach einer Frist gibt es nicht.</li>
-<li><strong>Beim Stoppen</strong> löscht die App die Sitzung mit allen Zeitpunkten und Standorten. iCloud überträgt die Löschung an deine Geräte und deine Watcher, sobald sie online sind. Der leere Freigabebereich mit der Liste der Beigetretenen kann in deinem iCloud-Speicher bleiben.</li>
+<li><strong>Beim Stoppen</strong> löscht die App die Sitzung mit allen Zeitpunkten, Standorten und Namen. iCloud überträgt die Löschung an deine Geräte und deine Watcher, sobald sie online sind. Der leere Freigabebereich mit der Liste der Beigetretenen kann in deinem iCloud-Speicher bleiben.</li>
 <li><strong>Als Watcher</strong> beendest du deine Teilnahme unter „Einstellungen“ mit „Alle Beobachtungen beenden“.</li>
 <li><strong>Löschst du die App,</strong> verschwinden die Daten auf dem iPhone. Einträge in iCloud bleiben, wenn du den Timer vorher nicht gestoppt hast. Du entfernst sie in den iOS-Einstellungen in der Speicherverwaltung von iCloud.</li></ul>
 <p>Bildschirmfotos oder Notizen deiner Watcher kann die App nicht löschen.</p>

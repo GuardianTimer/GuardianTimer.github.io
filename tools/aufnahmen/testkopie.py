@@ -29,9 +29,9 @@ edit("App/AppServices.swift", "        didSetup = true\n", """        didSetup =
             for (k, p) in [(52.515, 13.39), (52.521, 13.397), (52.519, 13.404), (52.527, 13.411)].enumerated() {
                 let i = Item(context: c)
                 c.assign(i, to: dataManager.sharedStore!)
-                i.id = UUID(); i.deviceName = "iPhone"; i.senderInstallationID = "demo"; i.session = s
+                i.id = UUID(); i.deviceName = UserDefaults.standard.string(forKey: "demoName") ?? "Lena"; i.senderInstallationID = "demo"; i.session = s
                 i.timestamp = Date(timeIntervalSinceNow: -60 * (17 + 10 * Double(3 - k)))
-                i.hasValidLocation = NSNumber(value: true); i.latitude = NSNumber(value: p.0); i.longitude = NSNumber(value: p.1)
+                i.hasValidLocation = NSNumber(value: !ProcessInfo.processInfo.arguments.contains("-ohneOrt")); i.latitude = NSNumber(value: p.0); i.longitude = NSNumber(value: p.1)
             }
             try! c.save()
             dataManager.subscribedSessionIDs = [s.id!.uuidString]
