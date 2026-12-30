@@ -17,14 +17,12 @@ final class SiteShots: XCTestCase {
         app.launch()
         sleep(1)
     }
-    /// Mitteilungen fragt die App in der Einführung oder beim Start ab. Hier genügt test1, die Freigabe gilt danach weiter.
+    /// Nach Mitteilungen fragt iOS beim ersten Start des Timers oder beim ersten Beobachten. Hier genügt test1, die Freigabe gilt danach weiter.
     func allowAlerts() {
-        for _ in 0..<2 {
-            let alert = sb.alerts.firstMatch
-            guard alert.waitForExistence(timeout: 4) else { return }
-            alert.buttons.element(boundBy: alert.buttons.count == 2 ? 1 : 0).tap()
-            sleep(1)
-        }
+        let alert = sb.alerts.firstMatch
+        guard alert.waitForExistence(timeout: 6) else { return XCTFail("keine Abfrage") }
+        alert.buttons.element(boundBy: 1).tap()
+        sleep(2)
     }
     func tap(_ key: String) { app.buttons[texts[key]!].firstMatch.tap() }
     func tab(_ index: Int) { app.tabBars.buttons.element(boundBy: index).tap(); sleep(1) }
@@ -38,9 +36,9 @@ final class SiteShots: XCTestCase {
     func lockButton() { XCUIDevice.shared.perform(NSSelectorFromString("pressLockButton")); sleep(2) }
 
     func test1Screens() {
-        app.launch(); sleep(3); shot("intro"); tap("button_allow"); allowAlerts()
+        app.launch(); sleep(3); shot("intro"); tap("onboarding_continue"); sleep(1)
         launch(minutes: 30); shot("ready")
-        launch(minutes: 30, ["-demo"]); tab(1); sleep(1); shot("alarm")
+        launch(minutes: 30, ["-demo"]); app.tabBars.buttons.element(boundBy: 1).tap(); allowAlerts(); shot("alarm")
         sleep(7); shot("list")
         app.staticTexts["Lena"].firstMatch.tap(); sleep(6); shot("map"); tap("button_close"); sleep(1)
         point(0.92, 0.105).tap(); sleep(2); shot("join"); tap("button_close"); sleep(1)
