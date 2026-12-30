@@ -69,7 +69,7 @@ final class SiteShots: XCTestCase {
             sb.buttons[add].firstMatch.tap(); sleep(2)
             let search = sb.searchFields.matching(NSPredicate(format: "placeholderValue CONTAINS 'idget'")).firstMatch
             _ = search.waitForExistence(timeout: 4); search.tap(); search.typeText("Guardian"); sleep(2)
-            sb.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'GuardianTimer' AND elementType IN {9, 75, 48}")).allElementsBoundByIndex.last?.tap(); sleep(2)
+            sb.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Guardian Timer' AND elementType IN {9, 75, 48}")).allElementsBoundByIndex.last?.tap(); sleep(2)
             for _ in 0..<size { sb.swipeLeft(); sleep(1) }
             sb.buttons.matching(NSPredicate(format: "label CONTAINS %@", add)).allElementsBoundByIndex.last?.tap(); sleep(2)
             XCUIDevice.shared.press(.home); sleep(1)
