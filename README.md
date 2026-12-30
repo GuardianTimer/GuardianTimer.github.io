@@ -28,7 +28,7 @@ Danach http://localhost:8765 aufrufen.
 
 ## Vor dem Veröffentlichen
 
-Alle gelb markierten Platzhalter ersetzen. Offen ist nur noch das Datum der Datenschutzerklärung. Diese Suche darf nichts mehr finden:
+Alle gelb markierten Platzhalter ersetzen. Zurzeit ist keiner mehr offen. Diese Suche darf nichts mehr finden:
 
 ```bash
 grep -rnE "PLATZHALTER|PLACEHOLDER" --include="*.html" .

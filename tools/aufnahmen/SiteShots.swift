@@ -46,7 +46,9 @@ final class SiteShots: XCTestCase {
         point(0.92, 0.105).tap(); sleep(2); shot("join"); tap("button_close"); sleep(1)
         tab(2); shot("settings"); tap("settings_button_unsubscribe_all"); sleep(2); shot("leave")
         // Beobachtung wirklich beenden, sonst liegen die Wiederholungen des Alarms über späteren Bildern
-        app.buttons.matching(NSPredicate(format: "label == %@", texts["settings_button_unsubscribe_all"]!)).allElementsBoundByIndex.last?.tap(); sleep(2)
+        // Nur im Dialog suchen, die gleichnamige Schaltfläche darunter ist verdeckt
+        app.sheets.firstMatch.buttons[texts["settings_button_unsubscribe_all"]!].tap(); sleep(2)
+        tab(1); XCTAssertFalse(app.staticTexts["Lena"].exists, "Beobachtung beendet")
         launch(minutes: 30); tab(0); tap("button_start"); sleep(3)
         tap("button_share_link"); sleep(2); shot("share"); tap("button_close"); sleep(2); shot("timer")
         app.buttons["watcherCount"].tap(); sleep(2); shot("watchers"); tap("button_close"); sleep(1); stopTimer()
